@@ -848,3 +848,91 @@ body {
         margin-top: 0;
     }
 }
+
+/* Projects page */
+.page-hero {
+    padding: 2rem 0 1rem;
+}
+
+.page-hero .section-title {
+    font-size: 140px;
+}
+
+.page-hero .section-title-yellow {
+    -webkit-text-stroke: 0;
+    color: var(--highlight-color);
+}
+
+.page-hero .section-title-bg {
+    -webkit-text-stroke: 2px rgba(226, 219, 201, 0.35);
+}
+
+.project-card {
+    background-color: var(--primary-color);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.project-card-header {
+    background-color: var(--primary-subtle-color);
+}
+
+.project-description {
+    max-width: 72ch;
+}
+
+.project-video {
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%;
+    border-radius: 16px;
+    overflow: hidden;
+    background-color: var(--primary-subtle-color);
+}
+
+.project-video iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.project-shot {
+    display: block;
+    border-radius: 16px;
+    overflow: hidden;
+    background-color: var(--primary-subtle-color);
+}
+
+.project-shot img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.project-shot:hover img {
+    transform: scale(1.04);
+}
+
+.project-links .btn-custom {
+    text-decoration: none;
+    color: var(--text-dark);
+}
+
+@media (max-width: 991.98px) {
+    .page-hero .section-title {
+        font-size: 90px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .page-hero .section-title {
+        font-size: 56px;
+    }
+
+    .project-shot img {
+        height: 180px;
+    }
+}

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects | Kai Wen</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@800&family=Inter:wght@400;600;700;800&display=swap"
+    rel="stylesheet" />
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <!-- AOS Animation CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <!-- Swiper JS CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <!-- custom style CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Fullscreen Menu Overlay -->
+  <div id="fullscreenMenu" class="fullscreen-menu-overlay">
+    <div class="container h-100">
+      <div class="row h-100 align-items-center">
+        <div class="col-lg-7">
+          <button id="closeMenuBtn" class="close-menu-btn position-absolute top-0 end-0 m-4">
+            <i class="fas fa-times fs-1"></i>
+          </button>
+
+          <nav class="fullscreen-menu-nav">
+            <ul class="list-unstyled">
+              <li><a href="index.html" class="menu-link">Home</a></li>
+              <li><a href="about.html" class="menu-link">About</a></li>
+              <li><a href="projects.html" class="menu-link">Projects</a></li>
+              <li><a href="contact.html" class="menu-link">Contact</a></li>
+            </ul>
+          </nav>
+
+          <div class="menu-social-links mt-5">
+            <a href="https://github.com/snailhand" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/simkaiwen" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/kaiwean/?hl=en" class="social-link" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-5 text-white py-3">
+          <p class="fs-3"><strong>Theory</strong> is when you know everything, but nothing works.
+            <br /><strong>Practice</strong> is when you don't know anything, yet everything works.
+            <br />In Programming, we combine both <strong>theory</strong> and <strong>practice</strong>;
+            <br />nothing works, and we don't know why.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="position-relative">
+    <div class="bg-dark-custom p-2 p-lg-5 m-3 m-lg-4 rounded-4">
+      <nav class="d-flex justify-content-between">
+        <div class="d-flex align-items-center gap-3">
+          <a href="index.html">
+            <img src="images/LOGO.png" class="img-fluid" alt="Brand Logo" style="max-height: 60px;" />
+          </a>
+          <a href="index.html" class="text-light-custom subtitle fw-bold text-decoration-none">YOUR PEEPO</a>
+        </div>
+
+        <button class="menu-toggle-btn btn d-flex align-items-center gap-2">
+          <span class="text-light-custom subtitle fw-bold">MENU</span>
+          <i class="fas fa-bars text-light-custom"></i>
+        </button>
+      </nav>
+
+      <div class="page-hero text-center overflow-hidden">
+        <div class="syne-font section-title section-title-yellow" data-aos="fade-up">Projects</div>
+        <div class="syne-font section-title section-title-bg" data-aos="fade-up" data-aos-delay="200">Projects</div>
+        <div class="syne-font section-title section-title-bg" data-aos="fade-up" data-aos-delay="400">Projects</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Intro -->
+  <section class="py-5">
+    <div class="container">
+      <p class="content-title mb-0" data-aos="fade-up">Selected work</p>
+      <p class="fs-5 mt-3 mb-0" style="max-width: 62ch;" data-aos="fade-up" data-aos-delay="150">
+        Assignments and passion projects. Duplicate a project block below for each new piece, then fill in the marked fields.
+      </p>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="pb-5 mb-5">
+    <div class="container d-flex flex-column gap-5">
+
+      <!--
+        PROJECT BLOCK
+        Copy everything from <article> through </article> to add another project.
+        Fill in:
+          1. Project name
+          2. Description
+          3. YouTube video id
+          4. Screenshot image paths
+          5. Links
+      -->
+      <article class="project-card" id="project-one" data-aos="fade-up">
+        <div class="project-card-header px-4 px-lg-5 py-4">
+          <!-- Optional label: year, course, or role -->
+          <div class="date-text mb-2">2026 · AWS Object Recognition</div>
+          <!-- 1. Project name -->
+          <h2 class="content-subtitle mb-0">RecycleNow</h2>
+        </div>
+
+        <div class="px-4 px-lg-5 py-4 py-lg-5">
+          <!-- 2. Description -->
+          <div class="project-description mb-5">
+            <p class="regular-text mb-3">
+              RecycleNow is a serverless web application. Users can upload photos of their household item, the photo is then classified by a custom label AWS Rekognition model into 1 of 5 material classes. These classes are mapped to their respective collection streams (commingled/e-waste) and the application returns the 5 nearest drop-off points for that stream, ranked by true spherical distance from the user’s device position.
+            </p>
+            <p class="regular-text mb-0">
+              RecycleNow is a serverless web application. Users can upload photos of their household item, the photo is then classified by a custom label AWS Rekognition model into 1 of 5 material classes. These classes are mapped to their respective collection streams (commingled/e-waste) and the application returns the 5 nearest drop-off points for that stream, ranked by true spherical distance from the user’s device position.
+            </p>
+          </div>
+
+          <!-- 3. YouTube video. Replace VIDEO_ID with the id from the watch URL (the part after v=). -->
+          <div class="project-video mb-5">
+            <iframe
+              src="https://www.youtube.com/embed/VIDEO_ID"
+              title="Project Name demo"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen>
+            </iframe>
+          </div>
+
+          <!-- 4. Screenshots. Add or remove <a> blocks. Clicking a shot opens the lightbox. -->
+          <div class="row g-3 mb-5">
+            <div class="col-md-4">
+              <a href="images/recyclenow/screenshot1.png" class="image-link project-shot" title="Project Name — screenshot 1">
+                <img src="images/recyclenow/screenshot1.png" alt="Project Name screenshot 1" />
+              </a>
+            </div>
+            <div class="col-md-4">
+              <a href="images/recyclenow/screenshot2.png" class="image-link project-shot" title="Project Name — screenshot 2">
+                <img src="images/recyclenow/screenshot2.png" alt="Project Name screenshot 2" />
+              </a>
+            </div>
+            <div class="col-md-4">
+              <a href="images/recyclenow/screenshot3.png" class="image-link project-shot" title="Project Name — screenshot 3">
+                <img src="images/recyclenow/screenshot3.png" alt="Project Name screenshot 3" />
+              </a>
+            </div>
+            <div class="col-md-6">
+              <a href="images/recyclenow/screenshot4.png" class="image-link project-shot" title="Project Name — screenshot 4">
+                <img src="images/recyclenow/screenshot4.png" alt="Project Name screenshot 4" />
+              </a>
+            </div>
+            <div class="col-md-6">
+              <a href="images/recyclenow/screenshot5.png" class="image-link project-shot" title="Project Name — screenshot 5">
+                <img src="images/recyclenow/screenshot5.png" alt="Project Name screenshot 5" />
+              </a>
+            </div>
+          </div>
+
+          <!-- 5. Links. Keep the ones you need and delete the rest. -->
+          <div class="project-links d-flex flex-wrap gap-3">
+            <a href="#" class="btn btn-custom btn-size-small d-inline-flex align-items-center gap-2" target="_blank" rel="noopener noreferrer">
+              <i class="fas fa-arrow-up-right-from-square"></i>
+              <span>Live demo</span>
+            </a>
+            <a href="#" class="btn btn-custom btn-size-small d-inline-flex align-items-center gap-2" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-github"></i>
+              <span>Source</span>
+            </a>
+            <a href="#" class="btn btn-custom btn-size-small d-inline-flex align-items-center gap-2" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-youtube"></i>
+              <span>Watch on YouTube</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" id="project-two" data-aos="fade-up">
+        <div class="project-card-header px-4 px-lg-5 py-4">
+          <div class="date-text mb-2">2026 · Machine Learning</div>
+          <h2 class="content-subtitle mb-0">YouTube Performance Predictor</h2>
+        </div>
+
+        <div class="px-4 px-lg-5 py-4 py-lg-5">
+          <div class="project-description mb-5">
+            <p class="regular-text mb-3">
+              Short summary of what this project is and who it is for.
+            </p>
+            <p class="regular-text mb-0">
+              A second paragraph for what you built, the tools you used, and what you learned.
+            </p>
+          </div>
+
+          <div class="project-video mb-5">
+            <iframe
+              src="https://www.youtube.com/embed/yYrKx56ITu0"
+              title="YouTube Performance Predictor demo"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen>
+            </iframe>
+          </div>
+
+          <div class="row g-3 mb-5">
+            <div class="col-md-4">
+              <a href="images/youtube_performance_predictor/screenshot1.png" class="image-link project-shot" title="YouTube Performance Predictor — screenshot 1">
+                <img src="images/youtube_performance_predictor/screenshot1.png" alt="YouTube Performance Predictor screenshot 1" />
+              </a>
+            </div>
+            <div class="col-md-4">
+              <a href="images/youtube_performance_predictor/screenshot2.png" class="image-link project-shot" title="Another Project Name — screenshot 2">
+                <img src="images/youtube_performance_predictor/screenshot2.png" alt="Another Project Name screenshot 2" />
+              </a>
+            </div>
+            <div class="col-md-4">
+              <a href="images/youtube_performance_predictor/screenshot3.png" class="image-link project-shot" title="Another Project Name — screenshot 3">
+                <img src="images/youtube_performance_predictor/screenshot3.png" alt="Another Project Name screenshot 3" />
+              </a>
+            </div>
+          </div>
+
+          <div class="project-links d-flex flex-wrap gap-3">
+            <a href="#" class="btn btn-custom btn-size-small d-inline-flex align-items-center gap-2" target="_blank" rel="noopener noreferrer">
+              <i class="fas fa-arrow-up-right-from-square"></i>
+              <span>Live demo</span>
+            </a>
+            <a href="#" class="btn btn-custom btn-size-small d-inline-flex align-items-center gap-2" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-github"></i>
+              <span>Source</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-5 bg-dark-custom rounded-4 m-3 m-lg-4">
+    <div class="container">
+      <div class="row mb-5">
+        <div class="col-md-3">
+          <div class="text-light-custom content-title fw-bold">Kai Wen</div>
+          <p class="text-light-custom mb-4">
+            You can find out more from my socials to get updates related with my projects and more.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="https://www.linkedin.com/in/simkaiwen" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-linkedin social-icon text-light-custom"></i></a>
+            <a href="t.me/ecgawelfare" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-telegram social-icon text-light-custom"></i></a>
+            <a href="wa.me/6588644682" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-whatsapp social-icon text-light-custom"></i></a>
+            <a href="https://www.facebook.com/sim.kai.1481" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-facebook-f social-icon text-light-custom"></i></a>
+            <a href="https://www.instagram.com/kaiwean/?hl=en" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-instagram social-icon text-light-custom"></i></a>
+            <a href="https://github.com/snailhand" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-github social-icon text-light-custom"></i></a>
+            <a href="https://discordapp.com/users/191046465278181376" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-discord social-icon text-light-custom"></i></a>
+          </div>
+        </div>
+
+        <div class="col-md-2">
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="index.html" class="footer-link">Home</a></li>
+            <li class="mb-2"><a href="about.html" class="footer-link">About</a></li>
+            <li class="mb-2"><a href="projects.html" class="footer-link">Projects</a></li>
+            <li class="mb-2"><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-5">
+          <p class="text-light-custom mb-4">
+            Feel free to contact for work or collaboration, or simply have any enquiries.
+          </p>
+          <p class="text-light-custom fst-italic fs-5">
+            <a href="mailto:kimsaiwen@gmail.com" class="text-light-custom" target="_blank">kimsaiwen@gmail.com</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="border-top border-light pt-4">
+        <p class="text-light-custom text-center mb-0">
+          An observer not by choice.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/jquery-1.11.0.min.js"></script>
+  <script src="js/plugins.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
